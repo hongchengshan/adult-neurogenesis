@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+*.rds
+*.h5ad
+*.h5
+*.loom
+*.qs
+*.bam
+*.fastq.gz

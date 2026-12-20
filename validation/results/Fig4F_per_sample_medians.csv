@@ -1,0 +1,17 @@
+sample,TF,ref_state,med_NSC,med_aNSC,med_NB,med_IMNs,ref_strictly_highest
+sample_1_whole_telencephalon,SOX9,NSC,0.0637,0.0377,0.0495,0.0377,True
+sample_1_whole_telencephalon,NFYC,NSC,0.0632,0.0368,0.05,0.0421,True
+sample_1_whole_telencephalon,GLI3,NSC,0.0597,0.0448,0.0448,0.0448,True
+sample_1_whole_telencephalon,JUN,NSC,0.0688,0.037,0.037,0.0423,True
+sample_1_whole_telencephalon,NR2F1,IMNs,0.0506,0.0545,0.0516,0.0681,True
+sample_1_whole_telencephalon,MEIS1,IMNs,0.0416,0.0441,0.0548,0.0619,True
+sample_1_whole_telencephalon,MEIS2,IMNs,0.0509,0.0553,0.0627,0.0693,True
+sample_1_whole_telencephalon,ZBTB18,IMNs,0.0511,0.0586,0.0571,0.0661,True
+sample_2_coronal_section,SOX9,NSC,0.0377,0.033,0.033,0.033,True
+sample_2_coronal_section,NFYC,NSC,0.0658,0.0368,0.0211,0.0316,True
+sample_2_coronal_section,GLI3,NSC,0.0672,0.0299,0.0299,0.0299,True
+sample_2_coronal_section,JUN,NSC,0.0688,0.037,0.0344,0.037,True
+sample_2_coronal_section,NR2F1,IMNs,0.0428,0.0525,0.0516,0.0681,True
+sample_2_coronal_section,MEIS1,IMNs,0.0345,0.0467,0.0421,0.0588,True
+sample_2_coronal_section,MEIS2,IMNs,0.0428,0.059,0.0546,0.0678,True
+sample_2_coronal_section,ZBTB18,IMNs,0.045,0.0601,0.0556,0.0661,True
